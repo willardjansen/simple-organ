@@ -32,4 +32,3 @@ track (Live, Bitwig) and play. The keyboard at the bottom of the window plays it
 It responds to note on/off, pitch bend (±2 semitones), the mod wheel (adds Motion
 depth), the sustain pedal and all-notes-off.
 
-Tested so far: nothing yet in a DAW.
