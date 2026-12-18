@@ -1,3 +1,11 @@
+## Simple Organ 0.1.1
+
+The first macOS build. The plugin itself is unchanged from 0.1.0, so on Windows there is no
+need to update.
+
+- **macOS download**, VST3 and CLAP, universal (Apple Silicon and Intel), for macOS 11 or later.
+  It is not notarised, so you need to clear the quarantine flag once: see `INSTALL.md`.
+
 ## Simple Organ 0.1.0
 
 A polyphonic drawbar organ with funky extras, as VST3 and CLAP.
