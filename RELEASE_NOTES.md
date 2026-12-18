@@ -11,4 +11,5 @@ A polyphonic drawbar organ with funky extras, as VST3 and CLAP.
 - **Reverb** with a **Gate** for cut-off '80s tails, then Volume, Pan and a Limit.
 - Nine factory presets and a playable keyboard in the window.
 
-**Windows only** for now. See `INSTALL.md` in the download.
+**Windows and macOS** (universal). The macOS build has not been
+tested in a DAW yet. See `INSTALL.md` in the download.
